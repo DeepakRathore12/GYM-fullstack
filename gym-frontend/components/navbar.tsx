@@ -47,16 +47,24 @@ export function Navbar() {
           </div>
 
           {/* CTA Button */}
-          <div className="hidden md:flex items-center space-x-4">
-            <Link href="/auth/login">
-              <Button
-                asChild
-                className="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-xl shadow-lg hover-glow"
-              >
-                Try Demo
-              </Button>
-            </Link>
+
+          <div
+            className="hidden md:flex items-center justify-center
+             px-6 py-3 rounded-xl font-semibold text-white 
+             bg-gradient-to-br from-green-500 to-green-600
+             hover:from-green-600 hover:to-green-700
+             focus:ring-2 focus:ring-green-400 focus:ring-offset-2
+             transition-all duration-200 cursor-pointer shadow-lg"
+            aria-label="Try Demo"
+            role="button"
+            tabIndex={0}
+            onClick={() => {
+              window.location.href = "/auth/login";
+            }}
+          >
+            Try Demo
           </div>
+
 
           {/* Mobile menu button */}
           <button
