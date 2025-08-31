@@ -21,6 +21,7 @@ const register = async (req, res) => {
       gym_name,
       gym_address,
       provider,
+      members
     } = req.body;
 
     // Basic validation (adjust as needed)
@@ -55,6 +56,7 @@ const register = async (req, res) => {
       gym_name,
       gym_address,
       provider,
+      members_range: members,
       // isVerified: false, // optional: add if you track email/otp verification
     });
     // console.log("Mongoose readyState:", require("mongoose").connection.readyState);
